@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.4.0 · Unreleased
+## 0.4.0 · First public release
 
-- Prepare universal macOS PKG, Windows x64 MSI, Linux amd64 DEB and four portable archives for GitHub Releases.
+- Ship a universal macOS PKG, a Windows x64 MSI, a Linux amd64 DEB and four portable archives.
 - Add optional GitHub release checks, a signed update manifest, explicit installation confirmation and `--offline`.
 - Support encrypted storage through macOS Keychain, Windows Credential Manager and Linux Secret Service.
 - Suggest profiles by unique author address and retain existing user settings.
