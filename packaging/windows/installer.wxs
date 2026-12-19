@@ -7,7 +7,6 @@
     <MajorUpgrade Schedule="afterInstallInitialize"
                   DowngradeErrorMessage="A newer version of lcommit-recap is already installed."/>
     <MediaTemplate EmbedCab="yes"/>
-    <Property Id="ARPNOMODIFY" Value="1"/>
     <Property Id="ARPURLINFOABOUT" Value="https://github.com/realfamousbae/lcommit-recap"/>
 
     <Directory Id="TARGETDIR" Name="SourceDir">
