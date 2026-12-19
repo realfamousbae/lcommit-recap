@@ -47,7 +47,7 @@ keyring = { version = "3.6.3", default-features = false, features = ["sync-secre
 
 [target.'cfg(windows)'.dependencies]
 zip = { version = "9.10", default-features = false, features = ["deflate"] }
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_Security_Authorization",
